@@ -1,5 +1,5 @@
 ## Welcome to iSpark Classroom
-This is the education and talent development arm of [iSpark Inno](https://github.com/iSpark-Inno), created to empower the next generation of African professionals. We design and deliver practical, industry‑driven training programs with real‑world experience to equip learners with in‑demand technical, entrepreneurial, and creative skills.
+This is the education and talent development arm of [iSpark Inno](https://isparkinno.com), created to empower the next generation of African professionals. We design and deliver practical, industry‑driven training programs with real‑world experience to equip learners with in‑demand technical, entrepreneurial, and creative skills.
 
 ----------------------
 #### Learn More
@@ -11,7 +11,7 @@ This is the education and talent development arm of [iSpark Inno](https://github
 Learning has become simpler with our custom LMS: [iSC-Learn](https://learn.isparkinno.com)
 
 -------------------------
-## 📂 What This Org Contains
+## What This Org Contains
 
 This organization is the central hub for **iSpark Classroom projects**. It is organized into two main parts:
 
@@ -25,9 +25,7 @@ This organization is the central hub for **iSpark Classroom projects**. It is or
 
 This org doubles as both a **learning archive** and a **portfolio space** for our trainees.
 
-------------------------------
-<img width="1536" height="1024" alt="20250912_0140_Collaborative Software Session_remix_01k4xnq4dmfj1t0zcbmrz8ejkm" src="https://github.com/user-attachments/assets/895d11d5-4f20-4d69-9721-7d0223ac8645" />
-
+<img width="1600" height="1059" alt="image" src="https://github.com/user-attachments/assets/729d304a-6068-49a4-93ac-98bdfd1679e5" />
 
 --------------------------
 ## Mission & Vision
@@ -36,9 +34,9 @@ At iSpark Classroom, our mission is to bridge the gap between academic knowledge
 ### Programs We Offer
 - Software Engineering
 - Data Analytics
-- Digital Literacy
+- Digital Literacy & AI
 - Creative Design
-- Mini Data & AI BootCamps
+- Programming Fundamentals
 - English as a Second Language
 
 ## How It Works
